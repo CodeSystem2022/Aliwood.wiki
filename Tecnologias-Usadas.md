@@ -7,4 +7,4 @@ En este proyecto hemos utilizados varias tecnologias en el cual acontinuacion se
 * Express.js
 * Mysql
 
-en las próximas paginas se les mostrara que es cada uno y como se utilizan
+En las próximas paginas se les mostrara que es cada uno y como se utilizan
