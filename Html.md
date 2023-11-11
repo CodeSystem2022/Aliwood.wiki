@@ -1,0 +1,5 @@
+HTML significa "Lenguaje de Marcado de Hipertexto" en inglés (Hypertext Markup Language), es un estándar que se utiliza para la creación y el diseño de páginas web. Fue desarrollado por el World Wide Web Consortium (W3C) con el objetivo de facilitar la creación y el intercambio de información en la World Wide Web.
+
+HTML proporciona una estructura básica para el contenido de una página web, utilizando una serie de elementos y etiquetas que definen la jerarquía y la disposición de los diferentes tipos de contenido, como texto, imágenes, enlaces, formularios, entre otros. Estos elementos permiten a los desarrolladores web crear documentos estructurados y enlazados que pueden ser interpretados por los navegadores web.
+
+Las páginas web suelen combinar HTML con otros lenguajes como CSS (Cascading Style Sheets) para gestionar el diseño y la presentación, así como JavaScript para agregar interactividad y dinamismo. En conjunto, HTML, CSS y JavaScript forman la base de la mayoría de los sitios web modernos.
